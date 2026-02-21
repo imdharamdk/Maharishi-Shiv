@@ -1,32 +1,12 @@
-# Go (Cosmos SDK)
-bin/
-vendor/
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-*.test
-*.out
+# Python
+__pycache__/
+*.pyc
+.venv/
 
-# Rust (Substrate)
-target/
-Cargo.lock
-**/*.rs.bk
+# Android
+.gradle/
+local.properties
+*.iml
 
-# Node (For DApps/Frontend if added later)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-package-lock.json
-.env
-
-# VSCode Editor Configs
-.vscode/
-.history
-*.code-workspace
-
-# OS Files
+# OS/editor
 .DS_Store
-Thumbs.db

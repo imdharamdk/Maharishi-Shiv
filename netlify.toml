@@ -1,0 +1,6 @@
+[build]
+  publish = "admin-web"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"

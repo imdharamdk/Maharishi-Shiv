@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>School Dashboard</h1>
+      <p>Attendance and Grades Management</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Track Attendance</h2>
+        <form id="attendance-form">
+          <input id="a-student-id" type="number" placeholder="Student ID" required />
+          <input id="a-student-name" type="text" placeholder="Student Name" required />
+          <input id="a-day" type="date" required />
+          <select id="a-status">
+            <option value="present">Present</option>
+            <option value="late">Late</option>
+            <option value="absent">Absent</option>
+          </select>
+          <input id="a-note" type="text" placeholder="Note" />
+          <button type="submit">Save Attendance</button>
+        </form>
+        <pre id="attendance-output"></pre>
+      </section>
+
+      <section>
+        <h2>Enter Grades</h2>
+        <form id="grade-form">
+          <input id="g-student-id" type="number" placeholder="Student ID" required />
+          <input id="g-student-name" type="text" placeholder="Student Name" required />
+          <input id="g-subject" type="text" placeholder="Subject" required />
+          <input id="g-exam" type="text" placeholder="Exam" required />
+          <input id="g-score" type="number" step="0.01" placeholder="Score" required />
+          <button type="submit">Save Grade</button>
+        </form>
+        <pre id="grade-output"></pre>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
