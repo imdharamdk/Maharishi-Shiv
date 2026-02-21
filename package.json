@@ -1,0 +1,11 @@
+{
+  "name": "school-commerce-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:netlify": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.33.2"
+  }
+}

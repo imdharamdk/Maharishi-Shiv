@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 0; background:#f5f7fb; color:#1c2a39; }
+header { background:#1f4a7a; color:white; padding:16px 24px; }
+main { display:grid; grid-template-columns:1fr 1fr; gap:16px; padding:16px; }
+section { background:white; border-radius:12px; padding:16px; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+form { display:grid; gap:8px; }
+input,select,button { padding:10px; border-radius:8px; border:1px solid #c9d2df; }
+button { background:#1f4a7a; color:white; border:none; cursor:pointer; }
+pre { background:#eef2f9; padding:12px; border-radius:8px; min-height:48px; }
